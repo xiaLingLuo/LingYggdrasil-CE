@@ -2,10 +2,8 @@
  * LingYggdrasil - A modern Minecraft skin/cape hosting and Yggdrasil API system
  * Copyright (C) 2026 XIAZHIRUI HUANG
  *
- * This program is free software: you can redistribute it and/or modify
- * it under the terms of the GNU Affero General Public License as published
- * by the Free Software Foundation, either version 3 of the License, or
- * (at your option) any later version.
+ * SPDX-License-Identifier: LicenseRef-AGPL-3.0-only-NC-X-1.0
+ * Licensed under the AGPL-3.0-only-NC-X-1.0. See LICENSE for full terms.
  */
 package im.xz.cn.i18n;
 
