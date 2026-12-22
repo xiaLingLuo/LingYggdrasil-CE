@@ -7,8 +7,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/version-2.10.1-blueviolet?style=flat-square" alt="Version" />
   <img src="https://img.shields.io/badge/Java-25-orange?style=flat-square" alt="Java" />
-  <a href="https://www.gnu.org/licenses/agpl-3.0">
-    <img src="https://img.shields.io/badge/License-AGPL--3.0-blue.svg?style=flat-square" alt="License: AGPL-3.0" />
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/License-AGPL--3.0--only--NC--X--1.0-blue.svg?style=flat-square" alt="License: AGPL-3.0-only-NC-X-1.0" />
   </a>
 </p>
 
@@ -191,4 +191,4 @@ Simplified Chinese (`zh-CN`) is built in. Language packs live under `core/src/ma
 
 ## License
 
-[GNU Affero General Public License v3.0](LICENSE)
+[AGPL-3.0-only-NC-X-1.0](LICENSE)

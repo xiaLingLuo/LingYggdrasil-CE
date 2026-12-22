@@ -38,4 +38,4 @@
 
 - 仓库：[github.com/xiaLingLuo/LingYggdrasil-CE](https://github.com/xiaLingLuo/LingYggdrasil-CE)
 - 在线预览：[ygg.minecraft.ist](https://ygg.minecraft.ist/)
-- 许可协议：[AGPL-3.0](../LICENSE)
+- 许可协议：[AGPL-3.0-only-NC-X-1.0](../LICENSE)
